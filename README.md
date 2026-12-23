@@ -2,9 +2,9 @@
 
 ### 🔗 [skill-mizan.vercel.app](https://skill-mizan.vercel.app)
 
-[![Mizo shows how SkillMizan works](docs/video/preview.gif)](docs/video/skillmizan.mp4)
+[![Mizo shows how SkillMizan works](docs/video/preview.gif)](https://skill-mizan.vercel.app/mizo.mp4)
 
-▶️ **[Watch the full video with sound](docs/video/skillmizan.mp4)** (44 seconds)
+▶️ **[Watch the full video with sound](https://skill-mizan.vercel.app/mizo.mp4)** (44 seconds)
 
 ![Home page: Mizo, the CV character, asks for your CV](docs/images/home.jpg)
 
