@@ -1,0 +1,5 @@
+# for ml/ and tests/
+-r requirements.txt
+scikit-learn
+pyarrow
+httpx

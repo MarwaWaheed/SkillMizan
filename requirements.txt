@@ -6,7 +6,3 @@ python-docx
 numpy
 onnxruntime
 tokenizers<1
-# only for ml/ and tests/
-scikit-learn
-pyarrow
-httpx

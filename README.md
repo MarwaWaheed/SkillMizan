@@ -20,7 +20,11 @@ python -m venv $HOME\.venvs\skillmizan
 
 بعد أول تثبيت على Windows، ممكن تشغّله بملف `start.bat` على طول.
 
-نموذج المعنى (حوالي 118MB) مش في Git. نزّل الملفين `tokenizer.json` و`onnx/model_quantized.onnx` من [Xenova/multilingual-e5-small](https://huggingface.co/Xenova/multilingual-e5-small) وحطهم في `models/`. من غيرهم الموقع بيشتغل، بس من غير جزء "تشابه المعنى".
+نموذج المعنى (حوالي 135MB) مش في Git. الأمر ده بينزّله من [Xenova/multilingual-e5-small](https://huggingface.co/Xenova/multilingual-e5-small) في `models/`. من غيره الموقع بيشتغل، بس من غير جزء "تشابه المعنى".
+
+```powershell
+& $HOME\.venvs\skillmizan\Scripts\python.exe ml/get_model.py
+```
 
 ## الملفات
 
@@ -32,7 +36,7 @@ python -m venv $HOME\.venvs\skillmizan
 | `app/more_jobs.py` | الوظايف الإضافية في خانة البحث |
 | `app/career.py` | درجة الاستعداد وخطة التعلم |
 | `app/embed.py` | تشابه المعنى بنموذج multilingual-e5-small |
-| `app/store.py` | التخزين المحلي (SQLite) |
+| `app/person.py` | فحص بيانات الزائر اللي بتيجي من متصفحه |
 | `app/main.py` | الـ API والموقع |
 | `ml/build_taxonomy.py` | قاموس المهارات وربطه بـ ESCO |
 | `ml/fetch_data.py` | تنزيل بيانات Djinni (حوالي 380MB) |
@@ -43,6 +47,10 @@ python -m venv $HOME\.venvs\skillmizan
 ## الاختبارات
 
 ```powershell
+& $HOME\.venvs\skillmizan\Scripts\python.exe -m pip install -r requirements-dev.txt
+```
+
+```powershell
 & $HOME\.venvs\skillmizan\Scripts\python.exe -m unittest discover tests
 ```
 
@@ -51,9 +59,9 @@ python -m venv $HOME\.venvs\skillmizan
 | في الدراسة | هنا | السبب |
 |---|---|---|
 | React + Vite | HTML وJavaScript | Node مش موجود على الجهاز |
-| PostgreSQL + pgvector | SQLite وNumPy | Docker وPostgreSQL مش موجودين، والبيانات صغيرة |
-| Login | Cookie على نفس الجهاز | نسخة محلية لشخص واحد |
-| Azure وMLflow | لسه | مرحلة النشر |
+| PostgreSQL + pgvector | متصفح الزائر وNumPy | السيرفر مش بيحفظ بيانات حد، وبيانات الوظايف صغيرة |
+| Login | من غير حساب | المهارات والدرجات في متصفح الزائر، ويقدر يمسحها |
+| Azure وMLflow | Vercel | استضافة مجانية تكفي الموقع |
 
 ## المستندات
 

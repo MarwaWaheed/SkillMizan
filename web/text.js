@@ -7,7 +7,7 @@ const TEXT = {
   n_jobs: ["الوظايف", "Jobs"], see_result: ["شوف نتيجتي", "See my result"], n_about: ["عن المشروع", "About"],
   
   start: ["ارفع الـ CV", "Upload your CV"], 
-  privacy: ["الملف بيتقري على الجهاز ده ومش بيتحفظ. بنحفظ مهاراتك ودرجاتك، ومعاهم سطر دليل لكل مهارة، وتقدر تمسحهم.", "Your file is read on this computer and isn't saved. We keep your skills and scores, with one line of evidence for each skill. You can delete them."],
+  privacy: ["الملف بيتقري مرة واحدة ومش بيتحفظ عندنا. مهاراتك ودرجاتك بتفضل في متصفحك إنت، وتقدر تمسحهم.", "Your file is read once and we don't keep it. Your skills and scores stay in your own browser, and you can delete them."],
   job_type: ["اكتب اسم الوظيفة…", "Type a job name…"], job_close: ["أقرب وظايف لمهاراتك:", "Closest to your skills:"], job_unknown: ["معندناش بيانات عن الوظيفة دي.", "We have no data on this job."],
   which: ["وصلني! نستهدف أنهي وظيفة؟", "Got it! Which job are we aiming for?"], oops: ["أوبس، حصلت مشكلة.", "Oops, something went wrong."], again: ["جرّب ملف تاني", "Try another file"],
   reading: ["بنقرا الـ CV…", "Reading your CV…"],

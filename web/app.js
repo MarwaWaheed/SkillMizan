@@ -13,11 +13,18 @@ const chips = (ids, kind = "") => `<ul class="chips">${ids.map(s => `<li class="
 const row = (name, value, width, note = "", kind = "", extra = "") => `<li><div class="head"><span>${name}</span><span class="num">${value}</span></div><div class="bar ${kind}"><i style="--w:${Math.max(0, Math.min(100, width))}%"></i>${extra}</div>${note ? `<small>${note}</small>` : ""}</li>`;
 const trackName = id => esc(pick(setup.tracks[id]));
 
-async function api(path, body, method) {
-  const options = body instanceof FormData ? { method: "POST", body } : body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : { method: method || "GET" };
+// The visitor's skills and scores stay in this browser and go along with the requests that need them.
+let state = null;
+try { state = JSON.parse(localStorage.person || "null"); } catch {}
+function keep(value) { state = value; try { value ? localStorage.person = JSON.stringify(value) : localStorage.removeItem("person"); } catch {} }
+async function api(path, body) {
+  if (path === "cv" && state) body.append("history", JSON.stringify(state.history));
+  const options = body instanceof FormData ? { method: "POST", body } : ["setup", "evaluation"].includes(path) ? {}
+    : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(path === "job-link" ? body : { ...body, state }) };
   const response = await fetch("/api/" + path, options);
   const data = await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(typeof data.error === "string" ? data.error : "failed");
+  if (data.state) keep(data.state);
   return data;
 }
 const problem = error => t(error instanceof TypeError ? "e_offline" : "e_" + error.message);
@@ -145,14 +152,14 @@ const pages = {
   // The score, what it is made of, and the next step. Everything else is folded.
   me: async () => {
     if (!me.cv) return { html: needCv() };
-    const plan = await api("plan?hours=" + kept.hours), score = Math.round(me.readiness.score), d = setup.demand[me.track];
+    const plan = await api("plan", { hours: kept.hours }), score = Math.round(me.readiness.score), d = setup.demand[me.track];
     return { html: `${talk([`<p>${t("ready_for", { job: `<strong>${trackName(me.track)}</strong>` })}</p><h1><b>${score}</b> ${t("of_100")}</h1><p>${t(score >= 75 ? "say_high" : score >= 50 ? "say_mid" : "say_low")}</p>`, have(me.core.filter(c => c.credit >= .7).map(c => c.skill)), work(plan.steps.map(x => x.skill))],
         `<div class="row"><button id="start">${t("start_plan")}</button><button class="quiet" id="other">${t("job_other")}</button></div><div id="change" hidden>${picker("job_type")}</div>`, { mood: face(score) })}
       <section class="column" id="plan">${planPart(plan)}</section>
       <section class="column folds">
         ${fold("points", t("why"), `<ul class="bars">${me.readiness.parts.map(p => row(t("p_" + p.part), `${one(p.points)} / ${p.max}`, 100 * p.points / p.max)).join("")}</ul><h3>${t("core")}</h3><p class="soft small">${t("core_note")} (${d.posts} ${t("posts")}، <bdi>${d.from} – ${d.to}</bdi>)</p><ul class="bars">${me.core.map(c => row(skill(c.skill), pct(c.demand), 100 * c.demand, `<span class="${c.credit >= .7 ? "ok" : "no"}">${t(c.credit >= .7 ? "have" : c.credit ? "part" : "none")}</span>`, c.credit >= .7 ? "" : "old")).join("")}</ul>`)}
         ${cvReport()}${fold("progress", t("progress"), progressPart())}
-        <div><button class="quiet" id="forget">${t("forget")}</button><p class="error" id="error" role="alert"></p></div></section>`, after: (token, calm) => { bindMe(plan.close); count(calm ? kept.score : 0); kept.score = score; } };
+        <div><button class="quiet" id="forget">${t("forget")}</button></div></section>`, after: (token, calm) => { bindMe(plan.close); count(calm ? kept.score : 0); kept.score = score; } };
   },
 
   // One box for a link or a job post, then one answer.
@@ -254,7 +261,7 @@ function bindMe(close) {
   document.querySelectorAll("[data-learned]").forEach(b => b.addEventListener("click", async () => { b.disabled = true; try { me = await api("learned", { skill: b.dataset.learned }); kept.result = null; } catch {} stay(); }));
   $("forget").addEventListener("click", async () => {
     if (!confirm(t("sure"))) return;
-    try { me = await api("me", null, "DELETE"); kept.result = null; kept.job = ""; location.hash = "home"; } catch (error) { $("error").textContent = problem(error); }
+    keep(null); me = { cv: null }; kept.result = null; kept.job = ""; location.hash = "home";
   });
 }
 

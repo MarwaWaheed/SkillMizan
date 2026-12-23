@@ -73,7 +73,7 @@ def _get(host, address, path, deadline):
     connection = PinnedConnection(host, address, timeout=5)
     try:
         connection.request("GET", path, headers={
-            "User-Agent": "Mozilla/5.0 (compatible; CVMatch/1.0)",
+            "User-Agent": "Mozilla/5.0 (compatible; SkillMizan/1.0)",
             "Accept": "text/html", "Accept-Encoding": "gzip",
         })
         response = connection.getresponse()
