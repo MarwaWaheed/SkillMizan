@@ -1,0 +1,4001 @@
+{
+ "programming": {
+  "en": "Programming",
+  "ar": "البرمجة",
+  "aliases": [
+   "coding"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 40,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "python": {
+  "en": "Python",
+  "ar": "بايثون",
+  "aliases": [
+   "python3"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 60,
+  "link": "https://docs.python.org/3/tutorial/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d"
+ },
+ "r": {
+  "en": "R",
+  "ar": "لغة R",
+  "aliases": [
+   "r language",
+   "rstudio",
+   "r programming"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 40,
+  "link": "https://r4ds.hadley.nz/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b"
+ },
+ "java": {
+  "en": "Java",
+  "ar": "جافا",
+  "aliases": [],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 80,
+  "link": "https://dev.java/learn/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389"
+ },
+ "javascript": {
+  "en": "JavaScript",
+  "ar": "جافاسكريبت",
+  "aliases": [
+   "js",
+   "es6",
+   "ecmascript"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 60,
+  "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7"
+ },
+ "scala": {
+  "en": "Scala",
+  "ar": "سكالا",
+  "aliases": [],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 60,
+  "link": "https://docs.scala-lang.org/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6"
+ },
+ "cpp": {
+  "en": "C++",
+  "ar": "سي بلس بلس",
+  "aliases": [
+   "cpp"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 80,
+  "link": "https://www.learncpp.com/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f"
+ },
+ "golang": {
+  "en": "Go",
+  "ar": "لغة Go",
+  "aliases": [
+   "golang"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 40,
+  "link": "https://go.dev/tour/",
+  "soft": false,
+  "esco": ""
+ },
+ "bash": {
+  "en": "Bash",
+  "ar": "باش",
+  "aliases": [
+   "shell scripting",
+   "bash scripting",
+   "shell script"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 10,
+  "link": "https://www.gnu.org/software/bash/manual/",
+  "soft": false,
+  "esco": ""
+ },
+ "sql": {
+  "en": "SQL",
+  "ar": "لغة SQL",
+  "aliases": [
+   "t-sql",
+   "tsql",
+   "pl/sql",
+   "sql queries",
+   "structured query language"
+  ],
+  "parents": [
+   "databases"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 25,
+  "link": "https://www.kaggle.com/learn/intro-to-sql",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742"
+ },
+ "databases": {
+  "en": "Databases",
+  "ar": "قواعد البيانات",
+  "aliases": [
+   "database",
+   "rdbms",
+   "relational databases",
+   "dbms"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 30,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576"
+ },
+ "postgresql": {
+  "en": "PostgreSQL",
+  "ar": "بوستجريس",
+  "aliases": [
+   "postgres",
+   "psql",
+   "postgre"
+  ],
+  "parents": [
+   "sql",
+   "databases"
+  ],
+  "group": "sqldb",
+  "first": [
+   "sql"
+  ],
+  "hours": 15,
+  "link": "https://www.postgresql.org/docs/current/tutorial.html",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996"
+ },
+ "mysql": {
+  "en": "MySQL",
+  "ar": "ماي إس كيو إل",
+  "aliases": [
+   "mariadb"
+  ],
+  "parents": [
+   "sql",
+   "databases"
+  ],
+  "group": "sqldb",
+  "first": [
+   "sql"
+  ],
+  "hours": 12,
+  "link": "https://dev.mysql.com/doc/refman/8.4/en/tutorial.html",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f"
+ },
+ "sqlserver": {
+  "en": "SQL Server",
+  "ar": "إس كيو إل سيرفر",
+  "aliases": [
+   "mssql",
+   "ms sql",
+   "microsoft sql server"
+  ],
+  "parents": [
+   "sql",
+   "databases"
+  ],
+  "group": "sqldb",
+  "first": [
+   "sql"
+  ],
+  "hours": 15,
+  "link": "https://learn.microsoft.com/en-us/sql/sql-server/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead"
+ },
+ "oracle": {
+  "en": "Oracle Database",
+  "ar": "أوراكل",
+  "aliases": [
+   "oracle db",
+   "oracle"
+  ],
+  "parents": [
+   "sql",
+   "databases"
+  ],
+  "group": "sqldb",
+  "first": [
+   "sql"
+  ],
+  "hours": 20,
+  "link": "https://docs.oracle.com/en/database/",
+  "soft": false,
+  "esco": ""
+ },
+ "nosql": {
+  "en": "NoSQL",
+  "ar": "قواعد NoSQL",
+  "aliases": [
+   "no-sql"
+  ],
+  "parents": [
+   "databases"
+  ],
+  "group": "",
+  "first": [
+   "databases"
+  ],
+  "hours": 10,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c"
+ },
+ "mongodb": {
+  "en": "MongoDB",
+  "ar": "مونجو دي بي",
+  "aliases": [
+   "mongo"
+  ],
+  "parents": [
+   "nosql",
+   "databases"
+  ],
+  "group": "nosqldb",
+  "first": [
+   "databases"
+  ],
+  "hours": 12,
+  "link": "https://learn.mongodb.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "redis": {
+  "en": "Redis",
+  "ar": "ريديس",
+  "aliases": [],
+  "parents": [
+   "nosql",
+   "databases"
+  ],
+  "group": "nosqldb",
+  "first": [
+   "databases"
+  ],
+  "hours": 8,
+  "link": "https://redis.io/learn/",
+  "soft": false,
+  "esco": ""
+ },
+ "elasticsearch": {
+  "en": "Elasticsearch",
+  "ar": "إلاستيك سيرش",
+  "aliases": [
+   "elastic search",
+   "elk"
+  ],
+  "parents": [
+   "nosql",
+   "databases"
+  ],
+  "group": "nosqldb",
+  "first": [
+   "databases"
+  ],
+  "hours": 15,
+  "link": "https://www.elastic.co/docs",
+  "soft": false,
+  "esco": ""
+ },
+ "statistics": {
+  "en": "Statistics",
+  "ar": "الإحصاء",
+  "aliases": [
+   "statistical analysis",
+   "statistical methods",
+   "statistical modeling",
+   "mathematical statistics",
+   "probability"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 40,
+  "link": "https://www.khanacademy.org/math/statistics-probability",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833"
+ },
+ "hypothesis": {
+  "en": "Hypothesis Testing",
+  "ar": "اختبار الفروض",
+  "aliases": [
+   "statistical tests",
+   "significance testing",
+   "a/b testing",
+   "ab testing",
+   "a/b tests",
+   "ab tests",
+   "a/b test"
+  ],
+  "parents": [
+   "statistics"
+  ],
+  "group": "",
+  "first": [
+   "statistics"
+  ],
+  "hours": 12,
+  "link": "https://www.khanacademy.org/math/statistics-probability",
+  "soft": false,
+  "esco": ""
+ },
+ "math": {
+  "en": "Mathematics",
+  "ar": "الرياضيات",
+  "aliases": [
+   "maths",
+   "linear algebra",
+   "calculus"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 50,
+  "link": "https://www.khanacademy.org/math/linear-algebra",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2"
+ },
+ "excel": {
+  "en": "Excel",
+  "ar": "إكسل",
+  "aliases": [
+   "ms excel",
+   "microsoft excel",
+   "google sheets",
+   "spreadsheets"
+  ],
+  "parents": [
+   "data_analysis"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 15,
+  "link": "https://support.microsoft.com/en-us/excel",
+  "soft": false,
+  "esco": ""
+ },
+ "data_analysis": {
+  "en": "Data Analysis",
+  "ar": "تحليل البيانات",
+  "aliases": [
+   "data analytics",
+   "analyze data",
+   "analysing data",
+   "analyzing data",
+   "analysis of data",
+   "exploratory data analysis",
+   "eda"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 30,
+  "link": "https://www.kaggle.com/learn/pandas",
+  "soft": false,
+  "esco": ""
+ },
+ "data_cleaning": {
+  "en": "Data Cleaning",
+  "ar": "تنظيف البيانات",
+  "aliases": [
+   "data preprocessing",
+   "data wrangling",
+   "data preparation",
+   "data quality"
+  ],
+  "parents": [
+   "data_analysis"
+  ],
+  "group": "",
+  "first": [
+   "pandas"
+  ],
+  "hours": 10,
+  "link": "https://www.kaggle.com/learn/data-cleaning",
+  "soft": false,
+  "esco": ""
+ },
+ "pandas": {
+  "en": "pandas",
+  "ar": "مكتبة pandas",
+  "aliases": [],
+  "parents": [
+   "python",
+   "data_analysis"
+  ],
+  "group": "",
+  "first": [
+   "python"
+  ],
+  "hours": 15,
+  "link": "https://pandas.pydata.org/docs/getting_started/",
+  "soft": false,
+  "esco": ""
+ },
+ "numpy": {
+  "en": "NumPy",
+  "ar": "مكتبة NumPy",
+  "aliases": [],
+  "parents": [
+   "python"
+  ],
+  "group": "",
+  "first": [
+   "python"
+  ],
+  "hours": 8,
+  "link": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+  "soft": false,
+  "esco": ""
+ },
+ "data_viz": {
+  "en": "Data Visualization",
+  "ar": "عرض البيانات بصريًا",
+  "aliases": [
+   "data visualisation",
+   "dashboards",
+   "dashboard",
+   "visualization",
+   "visualisation"
+  ],
+  "parents": [
+   "data_analysis"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 15,
+  "link": "https://www.kaggle.com/learn/data-visualization",
+  "soft": false,
+  "esco": ""
+ },
+ "tableau": {
+  "en": "Tableau",
+  "ar": "تابلوه",
+  "aliases": [],
+  "parents": [
+   "data_viz",
+   "bi"
+  ],
+  "group": "bitool",
+  "first": [
+   "data_viz"
+  ],
+  "hours": 15,
+  "link": "https://www.tableau.com/learn/training",
+  "soft": false,
+  "esco": ""
+ },
+ "powerbi": {
+  "en": "Power BI",
+  "ar": "باور بي آي",
+  "aliases": [
+   "powerbi",
+   "power-bi",
+   "dax"
+  ],
+  "parents": [
+   "data_viz",
+   "bi"
+  ],
+  "group": "bitool",
+  "first": [
+   "data_viz"
+  ],
+  "hours": 15,
+  "link": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+  "soft": false,
+  "esco": ""
+ },
+ "looker": {
+  "en": "Looker",
+  "ar": "لوكر",
+  "aliases": [
+   "looker studio",
+   "google data studio",
+   "data studio"
+  ],
+  "parents": [
+   "data_viz",
+   "bi"
+  ],
+  "group": "bitool",
+  "first": [
+   "data_viz"
+  ],
+  "hours": 10,
+  "link": "https://cloud.google.com/looker/docs",
+  "soft": false,
+  "esco": ""
+ },
+ "matplotlib": {
+  "en": "Matplotlib",
+  "ar": "مكتبة Matplotlib",
+  "aliases": [
+   "seaborn",
+   "plotly"
+  ],
+  "parents": [
+   "python",
+   "data_viz"
+  ],
+  "group": "",
+  "first": [
+   "python"
+  ],
+  "hours": 8,
+  "link": "https://matplotlib.org/stable/tutorials/",
+  "soft": false,
+  "esco": ""
+ },
+ "bi": {
+  "en": "Business Intelligence",
+  "ar": "ذكاء الأعمال",
+  "aliases": [
+   "bi tools",
+   "bi"
+  ],
+  "parents": [
+   "data_analysis"
+  ],
+  "group": "",
+  "first": [
+   "data_analysis"
+  ],
+  "hours": 15,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c"
+ },
+ "ga": {
+  "en": "Google Analytics",
+  "ar": "جوجل أناليتكس",
+  "aliases": [
+   "ga4"
+  ],
+  "parents": [
+   "product_analytics"
+  ],
+  "group": "webanalytics",
+  "first": [],
+  "hours": 8,
+  "link": "https://developers.google.com/analytics",
+  "soft": false,
+  "esco": ""
+ },
+ "amplitude": {
+  "en": "Amplitude",
+  "ar": "أمبليتيود",
+  "aliases": [
+   "mixpanel",
+   "firebase analytics"
+  ],
+  "parents": [
+   "product_analytics"
+  ],
+  "group": "webanalytics",
+  "first": [],
+  "hours": 6,
+  "link": "https://academy.amplitude.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "product_analytics": {
+  "en": "Product Analytics",
+  "ar": "تحليلات المنتج",
+  "aliases": [
+   "product metrics",
+   "retention",
+   "funnel",
+   "funnels",
+   "cohort analysis",
+   "web analytics"
+  ],
+  "parents": [
+   "data_analysis"
+  ],
+  "group": "",
+  "first": [
+   "data_analysis"
+  ],
+  "hours": 12,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2"
+ },
+ "ml": {
+  "en": "Machine Learning",
+  "ar": "تعلم الآلة",
+  "aliases": [
+   "machine-learning",
+   "ml",
+   "ml models",
+   "predictive modeling",
+   "predictive models",
+   "machine learning algorithms"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "python",
+   "statistics"
+  ],
+  "hours": 60,
+  "link": "https://developers.google.com/machine-learning/crash-course",
+  "soft": false,
+  "esco": ""
+ },
+ "sklearn": {
+  "en": "Scikit-learn",
+  "ar": "مكتبة Scikit-learn",
+  "aliases": [
+   "scikit learn",
+   "sklearn",
+   "scikit",
+   "سايكت ليرن"
+  ],
+  "parents": [
+   "ml",
+   "python"
+  ],
+  "group": "",
+  "first": [
+   "python",
+   "ml"
+  ],
+  "hours": 15,
+  "link": "https://scikit-learn.org/stable/getting_started.html",
+  "soft": false,
+  "esco": ""
+ },
+ "xgboost": {
+  "en": "XGBoost",
+  "ar": "مكتبة XGBoost",
+  "aliases": [
+   "lightgbm",
+   "catboost",
+   "gradient boosting"
+  ],
+  "parents": [
+   "ml",
+   "python"
+  ],
+  "group": "",
+  "first": [
+   "sklearn"
+  ],
+  "hours": 8,
+  "link": "https://xgboost.readthedocs.io/en/stable/get_started.html",
+  "soft": false,
+  "esco": ""
+ },
+ "dl": {
+  "en": "Deep Learning",
+  "ar": "التعلم العميق",
+  "aliases": [
+   "deep-learning",
+   "neural networks",
+   "neural network",
+   "cnn",
+   "rnn",
+   "transformers"
+  ],
+  "parents": [
+   "ml"
+  ],
+  "group": "",
+  "first": [
+   "ml"
+  ],
+  "hours": 50,
+  "link": "https://d2l.ai/",
+  "soft": false,
+  "esco": ""
+ },
+ "pytorch": {
+  "en": "PyTorch",
+  "ar": "باي تورش",
+  "aliases": [
+   "torch"
+  ],
+  "parents": [
+   "dl",
+   "python"
+  ],
+  "group": "dlframework",
+  "first": [
+   "dl"
+  ],
+  "hours": 25,
+  "link": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+  "soft": false,
+  "esco": ""
+ },
+ "tensorflow": {
+  "en": "TensorFlow",
+  "ar": "تنسور فلو",
+  "aliases": [
+   "tensor flow"
+  ],
+  "parents": [
+   "dl",
+   "python"
+  ],
+  "group": "dlframework",
+  "first": [
+   "dl"
+  ],
+  "hours": 25,
+  "link": "https://www.tensorflow.org/tutorials",
+  "soft": false,
+  "esco": ""
+ },
+ "keras": {
+  "en": "Keras",
+  "ar": "كيراس",
+  "aliases": [],
+  "parents": [
+   "dl",
+   "python"
+  ],
+  "group": "dlframework",
+  "first": [
+   "dl"
+  ],
+  "hours": 12,
+  "link": "https://keras.io/getting_started/",
+  "soft": false,
+  "esco": ""
+ },
+ "nlp": {
+  "en": "Natural Language Processing",
+  "ar": "معالجة اللغة الطبيعية",
+  "aliases": [
+   "nlp",
+   "text mining",
+   "bert",
+   "spacy",
+   "nltk"
+  ],
+  "parents": [
+   "ml"
+  ],
+  "group": "",
+  "first": [
+   "ml"
+  ],
+  "hours": 40,
+  "link": "https://huggingface.co/learn/nlp-course",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a"
+ },
+ "cv": {
+  "en": "Computer Vision",
+  "ar": "الرؤية الحاسوبية",
+  "aliases": [
+   "image processing",
+   "image recognition",
+   "object detection"
+  ],
+  "parents": [
+   "ml"
+  ],
+  "group": "",
+  "first": [
+   "dl"
+  ],
+  "hours": 40,
+  "link": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
+  "soft": false,
+  "esco": ""
+ },
+ "opencv": {
+  "en": "OpenCV",
+  "ar": "أوبن سي في",
+  "aliases": [
+   "open cv"
+  ],
+  "parents": [
+   "cv",
+   "python"
+  ],
+  "group": "",
+  "first": [
+   "cv"
+  ],
+  "hours": 15,
+  "link": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
+  "soft": false,
+  "esco": ""
+ },
+ "llm": {
+  "en": "Large Language Models",
+  "ar": "نماذج اللغة الكبيرة",
+  "aliases": [
+   "llm",
+   "llms",
+   "generative ai",
+   "langchain",
+   "gpt"
+  ],
+  "parents": [
+   "nlp"
+  ],
+  "group": "",
+  "first": [
+   "nlp"
+  ],
+  "hours": 25,
+  "link": "https://huggingface.co/learn/llm-course",
+  "soft": false,
+  "esco": ""
+ },
+ "recsys": {
+  "en": "Recommender Systems",
+  "ar": "أنظمة الترشيح",
+  "aliases": [
+   "recommendation systems",
+   "recommendation engine",
+   "recommendation system",
+   "recommender system"
+  ],
+  "parents": [
+   "ml"
+  ],
+  "group": "",
+  "first": [
+   "ml"
+  ],
+  "hours": 20,
+  "link": "https://developers.google.com/machine-learning/recommendation",
+  "soft": false,
+  "esco": ""
+ },
+ "timeseries": {
+  "en": "Time Series",
+  "ar": "السلاسل الزمنية",
+  "aliases": [
+   "time-series",
+   "forecasting"
+  ],
+  "parents": [
+   "statistics"
+  ],
+  "group": "",
+  "first": [
+   "statistics"
+  ],
+  "hours": 15,
+  "link": "https://www.kaggle.com/learn/time-series",
+  "soft": false,
+  "esco": ""
+ },
+ "mlops": {
+  "en": "MLOps",
+  "ar": "عمليات تعلم الآلة",
+  "aliases": [
+   "ml ops",
+   "model deployment",
+   "mlflow",
+   "kubeflow",
+   "sagemaker"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "ml",
+   "docker"
+  ],
+  "hours": 30,
+  "link": "https://mlflow.org/docs/latest/",
+  "soft": false,
+  "esco": ""
+ },
+ "bigdata": {
+  "en": "Big Data",
+  "ar": "البيانات الضخمة",
+  "aliases": [
+   "big-data",
+   "hadoop",
+   "hive",
+   "hdfs"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 30,
+  "link": "https://spark.apache.org/docs/latest/quick-start.html",
+  "soft": false,
+  "esco": ""
+ },
+ "spark": {
+  "en": "Apache Spark",
+  "ar": "أباتشي سبارك",
+  "aliases": [
+   "spark",
+   "pyspark",
+   "databricks"
+  ],
+  "parents": [
+   "bigdata"
+  ],
+  "group": "",
+  "first": [
+   "python",
+   "sql"
+  ],
+  "hours": 25,
+  "link": "https://spark.apache.org/docs/latest/quick-start.html",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f"
+ },
+ "airflow": {
+  "en": "Apache Airflow",
+  "ar": "أباتشي إير فلو",
+  "aliases": [
+   "airflow"
+  ],
+  "parents": [
+   "etl"
+  ],
+  "group": "",
+  "first": [
+   "python",
+   "etl"
+  ],
+  "hours": 12,
+  "link": "https://airflow.apache.org/docs/",
+  "soft": false,
+  "esco": ""
+ },
+ "etl": {
+  "en": "ETL",
+  "ar": "استخراج وتحويل البيانات",
+  "aliases": [
+   "elt",
+   "data pipelines",
+   "data pipeline",
+   "etl processes"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "sql"
+  ],
+  "hours": 15,
+  "link": "https://airflow.apache.org/docs/",
+  "soft": false,
+  "esco": ""
+ },
+ "dwh": {
+  "en": "Data Warehousing",
+  "ar": "مستودعات البيانات",
+  "aliases": [
+   "data warehouse",
+   "data warehouses",
+   "data lake",
+   "dwh",
+   "snowflake",
+   "bigquery",
+   "redshift"
+  ],
+  "parents": [
+   "databases"
+  ],
+  "group": "",
+  "first": [
+   "sql"
+  ],
+  "hours": 20,
+  "link": "https://cloud.google.com/bigquery/docs",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de"
+ },
+ "kafka": {
+  "en": "Apache Kafka",
+  "ar": "أباتشي كافكا",
+  "aliases": [
+   "kafka"
+  ],
+  "parents": [
+   "message_queues"
+  ],
+  "group": "broker",
+  "first": [],
+  "hours": 15,
+  "link": "https://kafka.apache.org/documentation/",
+  "soft": false,
+  "esco": ""
+ },
+ "rabbitmq": {
+  "en": "RabbitMQ",
+  "ar": "رابيت إم كيو",
+  "aliases": [
+   "rabbit mq"
+  ],
+  "parents": [
+   "message_queues"
+  ],
+  "group": "broker",
+  "first": [],
+  "hours": 8,
+  "link": "https://www.rabbitmq.com/tutorials",
+  "soft": false,
+  "esco": ""
+ },
+ "message_queues": {
+  "en": "Message Queues",
+  "ar": "طوابير الرسائل",
+  "aliases": [
+   "message broker",
+   "message brokers",
+   "message queue"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "backend"
+  ],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "backend": {
+  "en": "Backend Development",
+  "ar": "تطوير الـ Backend",
+  "aliases": [
+   "back-end",
+   "back end",
+   "server-side",
+   "backend developer"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 40,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "django": {
+  "en": "Django",
+  "ar": "جانجو",
+  "aliases": [
+   "drf",
+   "django rest framework"
+  ],
+  "parents": [
+   "python",
+   "backend",
+   "webframework"
+  ],
+  "group": "pyweb",
+  "first": [
+   "python"
+  ],
+  "hours": 30,
+  "link": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+  "soft": false,
+  "esco": ""
+ },
+ "flask": {
+  "en": "Flask",
+  "ar": "فلاسك",
+  "aliases": [],
+  "parents": [
+   "python",
+   "backend",
+   "webframework"
+  ],
+  "group": "pyweb",
+  "first": [
+   "python"
+  ],
+  "hours": 12,
+  "link": "https://flask.palletsprojects.com/en/stable/tutorial/",
+  "soft": false,
+  "esco": ""
+ },
+ "fastapi": {
+  "en": "FastAPI",
+  "ar": "فاست إيه بي آي",
+  "aliases": [
+   "fast api",
+   "aiohttp"
+  ],
+  "parents": [
+   "python",
+   "backend",
+   "webframework"
+  ],
+  "group": "pyweb",
+  "first": [
+   "python"
+  ],
+  "hours": 12,
+  "link": "https://fastapi.tiangolo.com/tutorial/",
+  "soft": false,
+  "esco": ""
+ },
+ "webframework": {
+  "en": "Web Frameworks",
+  "ar": "أطر الويب",
+  "aliases": [
+   "web framework"
+  ],
+  "parents": [
+   "backend"
+  ],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 15,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "rest": {
+  "en": "REST APIs",
+  "ar": "واجهات REST",
+  "aliases": [
+   "rest api",
+   "restful",
+   "rest",
+   "restful api",
+   "restful apis",
+   "api development",
+   "web services"
+  ],
+  "parents": [
+   "backend"
+  ],
+  "group": "apistyle",
+  "first": [
+   "backend"
+  ],
+  "hours": 10,
+  "link": "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+  "soft": false,
+  "esco": ""
+ },
+ "graphql": {
+  "en": "GraphQL",
+  "ar": "جراف كيو إل",
+  "aliases": [],
+  "parents": [
+   "backend"
+  ],
+  "group": "apistyle",
+  "first": [
+   "rest"
+  ],
+  "hours": 10,
+  "link": "https://graphql.org/learn/",
+  "soft": false,
+  "esco": ""
+ },
+ "microservices": {
+  "en": "Microservices",
+  "ar": "الخدمات المصغرة",
+  "aliases": [
+   "micro-services",
+   "microservice",
+   "microservice architecture"
+  ],
+  "parents": [
+   "backend"
+  ],
+  "group": "",
+  "first": [
+   "rest",
+   "docker"
+  ],
+  "hours": 20,
+  "link": "https://microservices.io/",
+  "soft": false,
+  "esco": ""
+ },
+ "orm": {
+  "en": "ORM",
+  "ar": "ربط الكائنات بقواعد البيانات",
+  "aliases": [
+   "sqlalchemy",
+   "django orm"
+  ],
+  "parents": [
+   "databases"
+  ],
+  "group": "",
+  "first": [
+   "sql"
+  ],
+  "hours": 6,
+  "link": "https://docs.sqlalchemy.org/en/20/tutorial/",
+  "soft": false,
+  "esco": ""
+ },
+ "celery": {
+  "en": "Celery",
+  "ar": "سيليري",
+  "aliases": [],
+  "parents": [
+   "python",
+   "message_queues"
+  ],
+  "group": "",
+  "first": [
+   "python"
+  ],
+  "hours": 6,
+  "link": "https://docs.celeryq.dev/en/stable/getting-started/",
+  "soft": false,
+  "esco": ""
+ },
+ "asyncio": {
+  "en": "Async Programming",
+  "ar": "البرمجة غير المتزامنة",
+  "aliases": [
+   "asyncio",
+   "asynchronous programming",
+   "async"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "python"
+  ],
+  "hours": 10,
+  "link": "https://docs.python.org/3/library/asyncio.html",
+  "soft": false,
+  "esco": ""
+ },
+ "algorithms": {
+  "en": "Algorithms and Data Structures",
+  "ar": "الخوارزميات وهياكل البيانات",
+  "aliases": [
+   "algorithms",
+   "data structures"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 40,
+  "link": "https://www.khanacademy.org/computing/computer-science/algorithms",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38"
+ },
+ "oop": {
+  "en": "Object-Oriented Programming",
+  "ar": "البرمجة كائنية التوجه",
+  "aliases": [
+   "oop",
+   "object oriented programming",
+   "object oriented",
+   "design patterns",
+   "solid principles"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 15,
+  "link": "https://docs.python.org/3/tutorial/classes.html",
+  "soft": false,
+  "esco": ""
+ },
+ "testing": {
+  "en": "Software Testing",
+  "ar": "اختبار البرمجيات",
+  "aliases": [
+   "unit testing",
+   "unit tests",
+   "unit test",
+   "tdd",
+   "integration tests",
+   "integration testing",
+   "quality assurance"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 12,
+  "link": "https://docs.pytest.org/en/stable/getting-started.html",
+  "soft": false,
+  "esco": ""
+ },
+ "git": {
+  "en": "Git",
+  "ar": "جيت",
+  "aliases": [
+   "github",
+   "gitlab",
+   "bitbucket",
+   "version control"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 8,
+  "link": "https://git-scm.com/book/en/v2",
+  "soft": false,
+  "esco": ""
+ },
+ "linux": {
+  "en": "Linux",
+  "ar": "لينكس",
+  "aliases": [
+   "unix",
+   "ubuntu"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 15,
+  "link": "https://linuxjourney.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "docker": {
+  "en": "Docker",
+  "ar": "دوكر",
+  "aliases": [
+   "docker-compose",
+   "docker compose",
+   "containerization"
+  ],
+  "parents": [
+   "containers"
+  ],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 12,
+  "link": "https://docs.docker.com/get-started/",
+  "soft": false,
+  "esco": ""
+ },
+ "containers": {
+  "en": "Containers",
+  "ar": "الحاويات",
+  "aliases": [
+   "container"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "kubernetes": {
+  "en": "Kubernetes",
+  "ar": "كوبرنيتس",
+  "aliases": [
+   "k8s",
+   "helm"
+  ],
+  "parents": [
+   "containers"
+  ],
+  "group": "",
+  "first": [
+   "docker"
+  ],
+  "hours": 30,
+  "link": "https://kubernetes.io/docs/tutorials/",
+  "soft": false,
+  "esco": ""
+ },
+ "cicd": {
+  "en": "CI/CD",
+  "ar": "التكامل والنشر المستمر",
+  "aliases": [
+   "ci cd",
+   "continuous integration",
+   "jenkins",
+   "github actions",
+   "gitlab ci"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "git"
+  ],
+  "hours": 12,
+  "link": "https://docs.github.com/en/actions",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da"
+ },
+ "cloud": {
+  "en": "Cloud Computing",
+  "ar": "الحوسبة السحابية",
+  "aliases": [
+   "cloud services",
+   "cloud platforms",
+   "cloud infrastructure"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 20,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "aws": {
+  "en": "AWS",
+  "ar": "أمازون AWS",
+  "aliases": [
+   "amazon web services",
+   "ec2",
+   "s3"
+  ],
+  "parents": [
+   "cloud"
+  ],
+  "group": "cloudprovider",
+  "first": [],
+  "hours": 25,
+  "link": "https://skillbuilder.aws/",
+  "soft": false,
+  "esco": ""
+ },
+ "azure": {
+  "en": "Microsoft Azure",
+  "ar": "مايكروسوفت أزور",
+  "aliases": [
+   "azure"
+  ],
+  "parents": [
+   "cloud"
+  ],
+  "group": "cloudprovider",
+  "first": [],
+  "hours": 25,
+  "link": "https://learn.microsoft.com/en-us/training/azure/",
+  "soft": false,
+  "esco": ""
+ },
+ "gcp": {
+  "en": "Google Cloud",
+  "ar": "جوجل كلاود",
+  "aliases": [
+   "google cloud platform",
+   "gcp"
+  ],
+  "parents": [
+   "cloud"
+  ],
+  "group": "cloudprovider",
+  "first": [],
+  "hours": 25,
+  "link": "https://cloud.google.com/docs",
+  "soft": false,
+  "esco": ""
+ },
+ "scraping": {
+  "en": "Web Scraping",
+  "ar": "جمع بيانات الويب",
+  "aliases": [
+   "scrapy",
+   "beautifulsoup",
+   "web-scraping",
+   "web scraper"
+  ],
+  "parents": [
+   "python"
+  ],
+  "group": "",
+  "first": [
+   "python"
+  ],
+  "hours": 8,
+  "link": "https://docs.scrapy.org/en/latest/intro/tutorial.html",
+  "soft": false,
+  "esco": ""
+ },
+ "html": {
+  "en": "HTML and CSS",
+  "ar": "HTML وCSS",
+  "aliases": [
+   "html",
+   "css",
+   "html5",
+   "css3"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 15,
+  "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+ },
+ "typescript": {
+  "en": "TypeScript",
+  "ar": "تايب سكريبت",
+  "aliases": [],
+  "parents": [
+   "javascript"
+  ],
+  "group": "",
+  "first": [
+   "javascript"
+  ],
+  "hours": 15,
+  "link": "https://www.typescriptlang.org/docs/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68"
+ },
+ "csharp": {
+  "en": "C#",
+  "ar": "سي شارب",
+  "aliases": [
+   "c sharp",
+   "csharp"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 60,
+  "link": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a"
+ },
+ "kotlin": {
+  "en": "Kotlin",
+  "ar": "كوتلن",
+  "aliases": [],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 40,
+  "link": "https://kotlinlang.org/docs/getting-started.html",
+  "soft": false,
+  "esco": ""
+ },
+ "frontend": {
+  "en": "Frontend Development",
+  "ar": "تطوير واجهات المواقع",
+  "aliases": [
+   "front-end",
+   "front end",
+   "frontend",
+   "web development",
+   "responsive design",
+   "responsive layout"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "html",
+   "javascript"
+  ],
+  "hours": 30,
+  "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+  "soft": false,
+  "esco": ""
+ },
+ "react": {
+  "en": "React",
+  "ar": "رياكت",
+  "aliases": [
+   "reactjs",
+   "react.js"
+  ],
+  "parents": [
+   "javascript",
+   "frontend"
+  ],
+  "group": "jsframework",
+  "first": [
+   "javascript"
+  ],
+  "hours": 30,
+  "link": "https://react.dev/learn",
+  "soft": false,
+  "esco": ""
+ },
+ "vue": {
+  "en": "Vue.js",
+  "ar": "فيو جي إس",
+  "aliases": [
+   "vue",
+   "vuejs",
+   "nuxt",
+   "nuxt.js"
+  ],
+  "parents": [
+   "javascript",
+   "frontend"
+  ],
+  "group": "jsframework",
+  "first": [
+   "javascript"
+  ],
+  "hours": 25,
+  "link": "https://vuejs.org/guide/introduction.html",
+  "soft": false,
+  "esco": ""
+ },
+ "angular": {
+  "en": "Angular",
+  "ar": "أنجولار",
+  "aliases": [
+   "angularjs",
+   "angular.js",
+   "rxjs"
+  ],
+  "parents": [
+   "javascript",
+   "frontend"
+  ],
+  "group": "jsframework",
+  "first": [
+   "typescript"
+  ],
+  "hours": 30,
+  "link": "https://angular.dev/tutorials",
+  "soft": false,
+  "esco": ""
+ },
+ "redux": {
+  "en": "Redux",
+  "ar": "ريدوكس",
+  "aliases": [
+   "mobx",
+   "redux toolkit",
+   "vuex"
+  ],
+  "parents": [
+   "javascript",
+   "frontend"
+  ],
+  "group": "",
+  "first": [
+   "react"
+  ],
+  "hours": 8,
+  "link": "https://redux.js.org/tutorials/essentials/part-1-overview-concepts",
+  "soft": false,
+  "esco": ""
+ },
+ "nextjs": {
+  "en": "Next.js",
+  "ar": "نكست جي إس",
+  "aliases": [
+   "nextjs",
+   "next js"
+  ],
+  "parents": [
+   "react"
+  ],
+  "group": "",
+  "first": [
+   "react"
+  ],
+  "hours": 12,
+  "link": "https://nextjs.org/learn",
+  "soft": false,
+  "esco": ""
+ },
+ "reactnative": {
+  "en": "React Native",
+  "ar": "رياكت نيتف",
+  "aliases": [
+   "react-native"
+  ],
+  "parents": [
+   "react"
+  ],
+  "group": "",
+  "first": [
+   "react"
+  ],
+  "hours": 25,
+  "link": "https://reactnative.dev/docs/getting-started",
+  "soft": false,
+  "esco": ""
+ },
+ "nodejs": {
+  "en": "Node.js",
+  "ar": "نود جي إس",
+  "aliases": [
+   "nodejs",
+   "node js",
+   "express.js",
+   "expressjs",
+   "nestjs",
+   "nest.js"
+  ],
+  "parents": [
+   "javascript",
+   "backend"
+  ],
+  "group": "",
+  "first": [
+   "javascript"
+  ],
+  "hours": 25,
+  "link": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+  "soft": false,
+  "esco": ""
+ },
+ "webpack": {
+  "en": "Webpack",
+  "ar": "ويب باك",
+  "aliases": [
+   "vite",
+   "babel",
+   "gulp"
+  ],
+  "parents": [
+   "frontend"
+  ],
+  "group": "",
+  "first": [
+   "javascript"
+  ],
+  "hours": 6,
+  "link": "https://webpack.js.org/guides/getting-started/",
+  "soft": false,
+  "esco": ""
+ },
+ "sass": {
+  "en": "Sass",
+  "ar": "ساس",
+  "aliases": [
+   "scss",
+   "tailwind",
+   "bootstrap",
+   "styled components"
+  ],
+  "parents": [
+   "html",
+   "frontend"
+  ],
+  "group": "",
+  "first": [
+   "html"
+  ],
+  "hours": 6,
+  "link": "https://sass-lang.com/guide/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5"
+ },
+ "jest": {
+  "en": "Jest",
+  "ar": "مكتبة Jest",
+  "aliases": [
+   "jasmine",
+   "react testing library"
+  ],
+  "parents": [
+   "testing",
+   "javascript"
+  ],
+  "group": "",
+  "first": [
+   "javascript",
+   "testing"
+  ],
+  "hours": 6,
+  "link": "https://jestjs.io/docs/getting-started",
+  "soft": false,
+  "esco": ""
+ },
+ "spring": {
+  "en": "Spring",
+  "ar": "سبرينج",
+  "aliases": [
+   "spring boot",
+   "spring framework",
+   "spring mvc",
+   "spring cloud",
+   "springboot"
+  ],
+  "parents": [
+   "java",
+   "backend",
+   "webframework"
+  ],
+  "group": "",
+  "first": [
+   "java"
+  ],
+  "hours": 35,
+  "link": "https://spring.io/guides",
+  "soft": false,
+  "esco": ""
+ },
+ "hibernate": {
+  "en": "Hibernate",
+  "ar": "هايبرنيت",
+  "aliases": [
+   "jpa",
+   "spring data"
+  ],
+  "parents": [
+   "java",
+   "orm"
+  ],
+  "group": "",
+  "first": [
+   "java",
+   "sql"
+  ],
+  "hours": 12,
+  "link": "https://hibernate.org/orm/documentation/getting-started/",
+  "soft": false,
+  "esco": ""
+ },
+ "maven": {
+  "en": "Maven",
+  "ar": "مافن",
+  "aliases": [
+   "gradle"
+  ],
+  "parents": [
+   "java"
+  ],
+  "group": "",
+  "first": [
+   "java"
+  ],
+  "hours": 5,
+  "link": "https://maven.apache.org/guides/getting-started/",
+  "soft": false,
+  "esco": ""
+ },
+ "junit": {
+  "en": "JUnit",
+  "ar": "جي يونت",
+  "aliases": [
+   "mockito",
+   "testng"
+  ],
+  "parents": [
+   "testing",
+   "java"
+  ],
+  "group": "",
+  "first": [
+   "java",
+   "testing"
+  ],
+  "hours": 6,
+  "link": "https://docs.junit.org/",
+  "soft": false,
+  "esco": ""
+ },
+ "multithreading": {
+  "en": "Multithreading",
+  "ar": "تعدد الخيوط",
+  "aliases": [
+   "concurrency",
+   "multi-threading",
+   "java concurrency"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 12,
+  "link": "https://dev.java/learn/",
+  "soft": false,
+  "esco": ""
+ },
+ "soap": {
+  "en": "SOAP",
+  "ar": "خدمات SOAP",
+  "aliases": [
+   "soap api"
+  ],
+  "parents": [
+   "backend"
+  ],
+  "group": "apistyle",
+  "first": [
+   "backend"
+  ],
+  "hours": 5,
+  "link": "https://developer.mozilla.org/en-US/docs/Glossary/SOAP",
+  "soft": false,
+  "esco": ""
+ },
+ "iac": {
+  "en": "Infrastructure as Code",
+  "ar": "البنية التحتية ككود",
+  "aliases": [
+   "iac",
+   "cloudformation"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "cloud"
+  ],
+  "hours": 10,
+  "link": "https://developer.hashicorp.com/terraform/tutorials",
+  "soft": false,
+  "esco": ""
+ },
+ "terraform": {
+  "en": "Terraform",
+  "ar": "تيرافورم",
+  "aliases": [
+   "terragrunt"
+  ],
+  "parents": [
+   "iac"
+  ],
+  "group": "",
+  "first": [
+   "cloud",
+   "linux"
+  ],
+  "hours": 15,
+  "link": "https://developer.hashicorp.com/terraform/tutorials",
+  "soft": false,
+  "esco": ""
+ },
+ "config_mgmt": {
+  "en": "Configuration Management",
+  "ar": "إدارة الإعدادات",
+  "aliases": [
+   "configuration management tools"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "ansible": {
+  "en": "Ansible",
+  "ar": "أنسيبل",
+  "aliases": [
+   "Puppet",
+   "Chef",
+   "saltstack"
+  ],
+  "parents": [
+   "config_mgmt"
+  ],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 12,
+  "link": "https://docs.ansible.com/ansible/latest/getting_started/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed"
+ },
+ "monitoring": {
+  "en": "Monitoring and Logging",
+  "ar": "مراقبة الأنظمة",
+  "aliases": [
+   "monitoring tools",
+   "monitoring systems",
+   "observability",
+   "alerting",
+   "datadog",
+   "zabbix",
+   "cloudwatch",
+   "monitoring and alerting"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 10,
+  "link": "https://prometheus.io/docs/introduction/overview/",
+  "soft": false,
+  "esco": ""
+ },
+ "prometheus": {
+  "en": "Prometheus and Grafana",
+  "ar": "بروميثيوس وجرافانا",
+  "aliases": [
+   "prometheus",
+   "grafana"
+  ],
+  "parents": [
+   "monitoring"
+  ],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 10,
+  "link": "https://prometheus.io/docs/introduction/overview/",
+  "soft": false,
+  "esco": ""
+ },
+ "networks": {
+  "en": "Computer Networks",
+  "ar": "شبكات الحاسب",
+  "aliases": [
+   "tcp/ip",
+   "dns",
+   "vpn",
+   "vpc",
+   "network protocols",
+   "load balancing",
+   "load balancer"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 20,
+  "link": "https://www.khanacademy.org/computing/computers-and-internet",
+  "soft": false,
+  "esco": ""
+ },
+ "nginx": {
+  "en": "Nginx",
+  "ar": "إنجن إكس",
+  "aliases": [
+   "apache http server",
+   "haproxy"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 6,
+  "link": "https://nginx.org/en/docs/beginners_guide.html",
+  "soft": false,
+  "esco": ""
+ },
+ "powershell": {
+  "en": "PowerShell",
+  "ar": "باور شيل",
+  "aliases": [],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 12,
+  "link": "https://learn.microsoft.com/en-us/powershell/",
+  "soft": false,
+  "esco": ""
+ },
+ "sysadmin": {
+  "en": "System Administration",
+  "ar": "إدارة الأنظمة",
+  "aliases": [
+   "linux administration",
+   "server administration",
+   "systems administration",
+   "windows server"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 25,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "serverless": {
+  "en": "Serverless",
+  "ar": "الحوسبة بدون خوادم",
+  "aliases": [
+   "aws lambda",
+   "azure functions",
+   "cloud functions"
+  ],
+  "parents": [
+   "cloud"
+  ],
+  "group": "",
+  "first": [
+   "cloud"
+  ],
+  "hours": 8,
+  "link": "https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html",
+  "soft": false,
+  "esco": ""
+ },
+ "data_modeling": {
+  "en": "Data Modeling",
+  "ar": "نمذجة البيانات",
+  "aliases": [
+   "data modelling",
+   "data models",
+   "data model",
+   "database design",
+   "dimensional modeling"
+  ],
+  "parents": [
+   "databases"
+  ],
+  "group": "",
+  "first": [
+   "sql"
+  ],
+  "hours": 12,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5"
+ },
+ "streaming": {
+  "en": "Stream Processing",
+  "ar": "معالجة البيانات اللحظية",
+  "aliases": [
+   "data streaming",
+   "kinesis",
+   "apache flink",
+   "flink",
+   "spark streaming",
+   "kafka streams",
+   "real-time data"
+  ],
+  "parents": [
+   "bigdata"
+  ],
+  "group": "",
+  "first": [
+   "python"
+  ],
+  "hours": 15,
+  "link": "https://nightlies.apache.org/flink/flink-docs-stable/",
+  "soft": false,
+  "esco": ""
+ },
+ "dbt": {
+  "en": "dbt",
+  "ar": "أداة dbt",
+  "aliases": [
+   "data build tool"
+  ],
+  "parents": [
+   "etl"
+  ],
+  "group": "",
+  "first": [
+   "sql"
+  ],
+  "hours": 8,
+  "link": "https://docs.getdbt.com/docs/introduction",
+  "soft": false,
+  "esco": ""
+ },
+ "cassandra": {
+  "en": "Cassandra",
+  "ar": "كاساندرا",
+  "aliases": [
+   "dynamodb",
+   "hbase"
+  ],
+  "parents": [
+   "nosql",
+   "databases"
+  ],
+  "group": "nosqldb",
+  "first": [
+   "databases"
+  ],
+  "hours": 10,
+  "link": "https://cassandra.apache.org/doc/latest/",
+  "soft": false,
+  "esco": ""
+ },
+ "business_analysis": {
+  "en": "Business Analysis",
+  "ar": "تحليل الأعمال",
+  "aliases": [
+   "business process analysis",
+   "business processes",
+   "gap analysis"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 25,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/9e84a506-df06-4be3-874a-fa01293e3dd5"
+ },
+ "requirements": {
+  "en": "Requirements Analysis",
+  "ar": "تحليل المتطلبات",
+  "aliases": [
+   "requirements gathering",
+   "requirement gathering",
+   "requirements elicitation",
+   "elicitation",
+   "requirements management",
+   "requirement analysis",
+   "business requirements",
+   "functional requirements",
+   "non-functional requirements",
+   "gathering requirements"
+  ],
+  "parents": [
+   "business_analysis"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 20,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "user_stories": {
+  "en": "User Stories and Use Cases",
+  "ar": "قصص المستخدم وحالات الاستخدام",
+  "aliases": [
+   "user stories",
+   "user story",
+   "use cases",
+   "acceptance criteria",
+   "product backlog",
+   "backlog"
+  ],
+  "parents": [
+   "requirements"
+  ],
+  "group": "",
+  "first": [
+   "requirements"
+  ],
+  "hours": 6,
+  "link": "https://www.atlassian.com/agile/project-management/user-stories",
+  "soft": false,
+  "esco": ""
+ },
+ "bpmn": {
+  "en": "BPMN",
+  "ar": "نمذجة العمليات BPMN",
+  "aliases": [
+   "business process modeling",
+   "business process modelling",
+   "process modeling",
+   "process mapping"
+  ],
+  "parents": [
+   "business_analysis"
+  ],
+  "group": "diagram",
+  "first": [],
+  "hours": 8,
+  "link": "https://camunda.com/bpmn/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb"
+ },
+ "uml": {
+  "en": "UML",
+  "ar": "لغة UML",
+  "aliases": [
+   "sequence diagrams",
+   "sequence diagram",
+   "class diagrams",
+   "activity diagrams"
+  ],
+  "parents": [],
+  "group": "diagram",
+  "first": [],
+  "hours": 8,
+  "link": "https://www.uml.org/what-is-uml.htm",
+  "soft": false,
+  "esco": ""
+ },
+ "prototyping": {
+  "en": "Prototyping",
+  "ar": "النماذج الأولية",
+  "aliases": [
+   "wireframes",
+   "wireframing",
+   "wireframe",
+   "mockups",
+   "mock-ups",
+   "balsamiq"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 10,
+  "link": "https://help.figma.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "documentation": {
+  "en": "Technical Documentation",
+  "ar": "التوثيق الفني",
+  "aliases": [
+   "confluence",
+   "project documentation",
+   "software requirements specification",
+   "srs",
+   "functional specifications",
+   "functional specification",
+   "technical specifications",
+   "software documentation"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "stakeholders": {
+  "en": "Stakeholder Management",
+  "ar": "إدارة أصحاب المصلحة",
+  "aliases": [
+   "stakeholder communication",
+   "stakeholders",
+   "stakeholder engagement"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "sdlc": {
+  "en": "SDLC",
+  "ar": "دورة حياة البرمجيات",
+  "aliases": [
+   "software development life cycle",
+   "software development lifecycle"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 6,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "manual_testing": {
+  "en": "Manual Testing",
+  "ar": "الاختبار اليدوي",
+  "aliases": [
+   "functional testing",
+   "regression testing",
+   "smoke testing",
+   "exploratory testing",
+   "black box testing",
+   "acceptance testing",
+   "usability testing"
+  ],
+  "parents": [
+   "testing"
+  ],
+  "group": "",
+  "first": [
+   "test_design"
+  ],
+  "hours": 15,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "test_design": {
+  "en": "Test Design and Documentation",
+  "ar": "تصميم وتوثيق الاختبارات",
+  "aliases": [
+   "test cases",
+   "test case",
+   "test plans",
+   "test plan",
+   "test documentation",
+   "test design",
+   "test scenarios",
+   "checklists",
+   "test design techniques"
+  ],
+  "parents": [
+   "testing"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 12,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "bug_tracking": {
+  "en": "Bug Tracking",
+  "ar": "تتبع الأخطاء",
+  "aliases": [
+   "bug reports",
+   "bug reporting",
+   "bug report",
+   "defect tracking",
+   "bug tracking systems",
+   "testrail"
+  ],
+  "parents": [
+   "testing"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 4,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "test_automation": {
+  "en": "Test Automation",
+  "ar": "أتمتة الاختبارات",
+  "aliases": [
+   "automated testing",
+   "automated tests",
+   "automation testing",
+   "automated test",
+   "autotests"
+  ],
+  "parents": [
+   "testing"
+  ],
+  "group": "",
+  "first": [
+   "programming",
+   "test_design"
+  ],
+  "hours": 20,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "selenium": {
+  "en": "Selenium",
+  "ar": "سيلينيوم",
+  "aliases": [
+   "selenium webdriver",
+   "webdriver"
+  ],
+  "parents": [
+   "test_automation"
+  ],
+  "group": "uitest",
+  "first": [
+   "test_automation"
+  ],
+  "hours": 15,
+  "link": "https://www.selenium.dev/documentation/",
+  "soft": false,
+  "esco": ""
+ },
+ "cypress": {
+  "en": "Cypress",
+  "ar": "سايبرس",
+  "aliases": [],
+  "parents": [
+   "test_automation",
+   "javascript"
+  ],
+  "group": "uitest",
+  "first": [
+   "test_automation",
+   "javascript"
+  ],
+  "hours": 12,
+  "link": "https://docs.cypress.io/",
+  "soft": false,
+  "esco": ""
+ },
+ "playwright": {
+  "en": "Playwright",
+  "ar": "بلاي رايت",
+  "aliases": [
+   "puppeteer"
+  ],
+  "parents": [
+   "test_automation"
+  ],
+  "group": "uitest",
+  "first": [
+   "test_automation"
+  ],
+  "hours": 12,
+  "link": "https://playwright.dev/docs/intro",
+  "soft": false,
+  "esco": ""
+ },
+ "api_testing": {
+  "en": "API Testing",
+  "ar": "اختبار الـ API",
+  "aliases": [
+   "postman",
+   "soapui",
+   "swagger",
+   "rest assured"
+  ],
+  "parents": [
+   "testing"
+  ],
+  "group": "",
+  "first": [
+   "rest"
+  ],
+  "hours": 8,
+  "link": "https://learning.postman.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "mobile_testing": {
+  "en": "Mobile Testing",
+  "ar": "اختبار تطبيقات الموبايل",
+  "aliases": [
+   "mobile application testing",
+   "mobile app testing",
+   "appium"
+  ],
+  "parents": [
+   "testing"
+  ],
+  "group": "",
+  "first": [
+   "test_design"
+  ],
+  "hours": 10,
+  "link": "https://appium.io/docs/en/latest/",
+  "soft": false,
+  "esco": ""
+ },
+ "performance_testing": {
+  "en": "Performance Testing",
+  "ar": "اختبار الأداء",
+  "aliases": [
+   "load testing",
+   "stress testing",
+   "jmeter",
+   "gatling"
+  ],
+  "parents": [
+   "testing"
+  ],
+  "group": "",
+  "first": [
+   "testing"
+  ],
+  "hours": 12,
+  "link": "https://jmeter.apache.org/usermanual/",
+  "soft": false,
+  "esco": ""
+ },
+ "pytest": {
+  "en": "pytest",
+  "ar": "مكتبة pytest",
+  "aliases": [
+   "unittest"
+  ],
+  "parents": [
+   "testing",
+   "python"
+  ],
+  "group": "",
+  "first": [
+   "python",
+   "testing"
+  ],
+  "hours": 6,
+  "link": "https://docs.pytest.org/en/stable/getting-started.html",
+  "soft": false,
+  "esco": ""
+ },
+ "dotnet": {
+  "en": ".NET",
+  "ar": "دوت نت",
+  "aliases": [
+   "dotnet",
+   ".net core",
+   "asp.net",
+   "asp.net core",
+   "asp.net mvc",
+   ".net framework",
+   "entity framework",
+   "ef core"
+  ],
+  "parents": [
+   "csharp",
+   "backend",
+   "webframework"
+  ],
+  "group": "",
+  "first": [
+   "csharp"
+  ],
+  "hours": 35,
+  "link": "https://learn.microsoft.com/en-us/dotnet/",
+  "soft": false,
+  "esco": ""
+ },
+ "php": {
+  "en": "PHP",
+  "ar": "لغة PHP",
+  "aliases": [
+   "php7",
+   "php8"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 40,
+  "link": "https://www.php.net/manual/en/tutorial.php",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f"
+ },
+ "laravel": {
+  "en": "Laravel",
+  "ar": "لارافيل",
+  "aliases": [
+   "symfony",
+   "yii",
+   "yii2",
+   "codeigniter",
+   "zend"
+  ],
+  "parents": [
+   "php",
+   "backend",
+   "webframework"
+  ],
+  "group": "",
+  "first": [
+   "php"
+  ],
+  "hours": 25,
+  "link": "https://laravel.com/docs",
+  "soft": false,
+  "esco": ""
+ },
+ "wordpress": {
+  "en": "WordPress",
+  "ar": "ووردبريس",
+  "aliases": [
+   "woocommerce",
+   "elementor",
+   "magento",
+   "drupal",
+   "shopify"
+  ],
+  "parents": [],
+  "group": "cms",
+  "first": [],
+  "hours": 12,
+  "link": "https://learn.wordpress.org/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0"
+ },
+ "ruby": {
+  "en": "Ruby",
+  "ar": "لغة Ruby",
+  "aliases": [],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 40,
+  "link": "https://www.ruby-lang.org/en/documentation/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3"
+ },
+ "rails": {
+  "en": "Ruby on Rails",
+  "ar": "روبي أون ريلز",
+  "aliases": [
+   "rails",
+   "ror"
+  ],
+  "parents": [
+   "ruby",
+   "backend",
+   "webframework"
+  ],
+  "group": "",
+  "first": [
+   "ruby"
+  ],
+  "hours": 30,
+  "link": "https://guides.rubyonrails.org/",
+  "soft": false,
+  "esco": ""
+ },
+ "rust": {
+  "en": "Rust",
+  "ar": "لغة Rust",
+  "aliases": [],
+  "parents": [
+   "programming"
+  ],
+  "group": "language",
+  "first": [],
+  "hours": 60,
+  "link": "https://doc.rust-lang.org/book/",
+  "soft": false,
+  "esco": ""
+ },
+ "swift": {
+  "en": "Swift",
+  "ar": "سويفت",
+  "aliases": [
+   "swiftui",
+   "uikit",
+   "objective-c",
+   "cocoa touch"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 40,
+  "link": "https://docs.swift.org/swift-book/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a"
+ },
+ "ios_dev": {
+  "en": "iOS Development",
+  "ar": "تطوير تطبيقات iOS",
+  "aliases": [
+   "ios sdk",
+   "xcode",
+   "core data",
+   "coredata",
+   "cocoapods",
+   "ios app development"
+  ],
+  "parents": [
+   "mobile"
+  ],
+  "group": "mobileplatform",
+  "first": [
+   "swift"
+  ],
+  "hours": 35,
+  "link": "https://developer.apple.com/tutorials/swiftui",
+  "soft": false,
+  "esco": ""
+ },
+ "android_dev": {
+  "en": "Android Development",
+  "ar": "تطوير تطبيقات أندرويد",
+  "aliases": [
+   "android sdk",
+   "android studio",
+   "jetpack",
+   "jetpack compose",
+   "jetpack libraries",
+   "retrofit",
+   "android app development"
+  ],
+  "parents": [
+   "mobile"
+  ],
+  "group": "mobileplatform",
+  "first": [
+   "kotlin"
+  ],
+  "hours": 35,
+  "link": "https://developer.android.com/courses",
+  "soft": false,
+  "esco": ""
+ },
+ "mobile": {
+  "en": "Mobile Development",
+  "ar": "تطوير تطبيقات الموبايل",
+  "aliases": [
+   "mobile apps",
+   "mobile applications",
+   "mobile app development",
+   "mobile application development"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 30,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "flutter": {
+  "en": "Flutter",
+  "ar": "فلاتر",
+  "aliases": [
+   "dart",
+   "riverpod"
+  ],
+  "parents": [
+   "mobile"
+  ],
+  "group": "crossplatform",
+  "first": [
+   "programming"
+  ],
+  "hours": 30,
+  "link": "https://docs.flutter.dev/get-started/codelab",
+  "soft": false,
+  "esco": ""
+ },
+ "firebase": {
+  "en": "Firebase",
+  "ar": "فايربيز",
+  "aliases": [
+   "firestore"
+  ],
+  "parents": [
+   "cloud"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 8,
+  "link": "https://firebase.google.com/docs",
+  "soft": false,
+  "esco": ""
+ },
+ "state_arch": {
+  "en": "App Architecture Patterns",
+  "ar": "أنماط بناء التطبيقات",
+  "aliases": [
+   "mvvm",
+   "mvp",
+   "viper",
+   "clean architecture",
+   "mvc"
+  ],
+  "parents": [
+   "oop"
+  ],
+  "group": "",
+  "first": [
+   "oop"
+  ],
+  "hours": 10,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "embedded": {
+  "en": "Embedded Systems",
+  "ar": "الأنظمة المدمجة",
+  "aliases": [
+   "firmware",
+   "microcontrollers",
+   "microcontroller",
+   "stm32",
+   "rtos",
+   "freertos",
+   "arduino",
+   "embedded software",
+   "embedded linux"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "cpp"
+  ],
+  "hours": 40,
+  "link": "https://docs.arduino.cc/learn/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d"
+ },
+ "qt": {
+  "en": "Qt",
+  "ar": "مكتبة Qt",
+  "aliases": [
+   "qml"
+  ],
+  "parents": [
+   "cpp"
+  ],
+  "group": "",
+  "first": [
+   "cpp"
+  ],
+  "hours": 20,
+  "link": "https://doc.qt.io/",
+  "soft": false,
+  "esco": ""
+ },
+ "game_dev": {
+  "en": "Game Development",
+  "ar": "تطوير الألعاب",
+  "aliases": [
+   "game design",
+   "gameplay",
+   "game engines",
+   "game engine"
+  ],
+  "parents": [
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 30,
+  "link": "https://learn.unity.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "unity": {
+  "en": "Unity",
+  "ar": "يونيتي",
+  "aliases": [
+   "unity3d",
+   "unity 3d"
+  ],
+  "parents": [
+   "game_dev"
+  ],
+  "group": "gameengine",
+  "first": [
+   "csharp"
+  ],
+  "hours": 40,
+  "link": "https://learn.unity.com/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/d1a86399-24d8-415f-98b9-e8cbb6b04a26"
+ },
+ "unreal": {
+  "en": "Unreal Engine",
+  "ar": "أنريل إنجن",
+  "aliases": [
+   "ue4",
+   "ue5"
+  ],
+  "parents": [
+   "game_dev"
+  ],
+  "group": "gameengine",
+  "first": [
+   "cpp"
+  ],
+  "hours": 45,
+  "link": "https://dev.epicgames.com/documentation/en-us/unreal-engine",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/b04c4965-4fd7-4dfa-a8d4-0cec5c5f5d0c"
+ },
+ "blockchain": {
+  "en": "Blockchain",
+  "ar": "البلوك تشين",
+  "aliases": [
+   "web3",
+   "web3.js",
+   "ethers.js",
+   "ethereum",
+   "defi",
+   "smart contracts",
+   "smart contract"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "programming"
+  ],
+  "hours": 25,
+  "link": "https://ethereum.org/en/developers/docs/",
+  "soft": false,
+  "esco": ""
+ },
+ "solidity": {
+  "en": "Solidity",
+  "ar": "سوليديتي",
+  "aliases": [
+   "hardhat",
+   "truffle"
+  ],
+  "parents": [
+   "blockchain",
+   "programming"
+  ],
+  "group": "",
+  "first": [
+   "blockchain"
+  ],
+  "hours": 25,
+  "link": "https://docs.soliditylang.org/",
+  "soft": false,
+  "esco": ""
+ },
+ "cybersecurity": {
+  "en": "Cybersecurity",
+  "ar": "الأمن السيبراني",
+  "aliases": [
+   "cyber security",
+   "information security",
+   "infosec",
+   "network security",
+   "application security",
+   "cloud security",
+   "iso 27001"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "networks"
+  ],
+  "hours": 40,
+  "link": "https://owasp.org/www-project-top-ten/",
+  "soft": false,
+  "esco": ""
+ },
+ "pentest": {
+  "en": "Penetration Testing",
+  "ar": "اختبار الاختراق",
+  "aliases": [
+   "pentest",
+   "pentesting",
+   "burp suite",
+   "kali linux",
+   "metasploit",
+   "vulnerability assessment",
+   "vulnerability scanning",
+   "owasp",
+   "ethical hacking"
+  ],
+  "parents": [
+   "cybersecurity"
+  ],
+  "group": "",
+  "first": [
+   "cybersecurity",
+   "linux"
+  ],
+  "hours": 40,
+  "link": "https://portswigger.net/web-security",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe"
+ },
+ "siem": {
+  "en": "Security Monitoring",
+  "ar": "مراقبة الأمن",
+  "aliases": [
+   "siem",
+   "splunk",
+   "incident response",
+   "soc",
+   "threat intelligence",
+   "threat modeling",
+   "ids/ips"
+  ],
+  "parents": [
+   "cybersecurity"
+  ],
+  "group": "",
+  "first": [
+   "cybersecurity"
+  ],
+  "hours": 25,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "windows_admin": {
+  "en": "Windows and Active Directory",
+  "ar": "إدارة ويندوز",
+  "aliases": [
+   "active directory",
+   "windows administration",
+   "group policy",
+   "office 365",
+   "microsoft 365",
+   "exchange server"
+  ],
+  "parents": [
+   "sysadmin"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 15,
+  "link": "https://learn.microsoft.com/en-us/training/",
+  "soft": false,
+  "esco": ""
+ },
+ "virtualization": {
+  "en": "Virtualization",
+  "ar": "الأنظمة الافتراضية",
+  "aliases": [
+   "vmware",
+   "hyper-v",
+   "proxmox",
+   "vsphere",
+   "esxi"
+  ],
+  "parents": [
+   "sysadmin"
+  ],
+  "group": "",
+  "first": [
+   "linux"
+  ],
+  "hours": 12,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "cisco": {
+  "en": "Network Equipment",
+  "ar": "أجهزة الشبكات",
+  "aliases": [
+   "cisco",
+   "ccna",
+   "mikrotik",
+   "routers",
+   "switches",
+   "firewalls",
+   "firewall",
+   "routing"
+  ],
+  "parents": [
+   "networks"
+  ],
+  "group": "",
+  "first": [
+   "networks"
+  ],
+  "hours": 25,
+  "link": "https://www.netacad.com/",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/709ef32a-7435-48e2-8fa2-16e389ecab8a"
+ },
+ "tech_support": {
+  "en": "Technical Support",
+  "ar": "الدعم الفني",
+  "aliases": [
+   "troubleshooting",
+   "customer support",
+   "help desk",
+   "helpdesk",
+   "user support",
+   "zendesk",
+   "freshdesk",
+   "ticketing system",
+   "intercom"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 12,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "db_admin": {
+  "en": "Database Performance",
+  "ar": "أداء قواعد البيانات",
+  "aliases": [
+   "query optimization",
+   "query tuning",
+   "performance tuning",
+   "stored procedures",
+   "database administration",
+   "indexes",
+   "ssis",
+   "ssrs"
+  ],
+  "parents": [
+   "databases"
+  ],
+  "group": "",
+  "first": [
+   "sql"
+  ],
+  "hours": 15,
+  "link": "https://use-the-index-luke.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "project_mgmt": {
+  "en": "Project Management",
+  "ar": "إدارة المشروعات",
+  "aliases": [
+   "project planning",
+   "project manager",
+   "pmp",
+   "pmbok",
+   "prince2",
+   "ms project",
+   "project delivery"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 25,
+  "link": "https://www.pmi.org/learning/library",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388"
+ },
+ "risk_mgmt": {
+  "en": "Risk Management",
+  "ar": "إدارة المخاطر",
+  "aliases": [
+   "risk assessment",
+   "project risks"
+  ],
+  "parents": [
+   "project_mgmt"
+  ],
+  "group": "",
+  "first": [
+   "project_mgmt"
+  ],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/6eff134b-e34f-4d6e-a6e8-5e47cf2228d0"
+ },
+ "budgeting": {
+  "en": "Budgeting",
+  "ar": "إعداد الميزانيات",
+  "aliases": [
+   "budget management",
+   "project budget",
+   "budgets",
+   "cost management"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "estimation": {
+  "en": "Estimation and Scheduling",
+  "ar": "التقدير والجدولة",
+  "aliases": [
+   "estimations",
+   "project estimation",
+   "gantt",
+   "project schedule",
+   "resource planning",
+   "sprint planning"
+  ],
+  "parents": [
+   "project_mgmt"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 6,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "team_lead": {
+  "en": "Team Leadership",
+  "ar": "قيادة الفرق",
+  "aliases": [
+   "team management",
+   "people management",
+   "leadership",
+   "mentoring",
+   "team lead"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 15,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "product_mgmt": {
+  "en": "Product Management",
+  "ar": "إدارة المنتجات",
+  "aliases": [
+   "product roadmap",
+   "roadmap",
+   "product strategy",
+   "product vision",
+   "product development",
+   "go-to-market"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 25,
+  "link": "https://www.atlassian.com/agile/product-management",
+  "soft": false,
+  "esco": ""
+ },
+ "user_research": {
+  "en": "User Research",
+  "ar": "أبحاث المستخدمين",
+  "aliases": [
+   "ux research",
+   "usability tests",
+   "user interviews",
+   "customer interviews",
+   "customer development",
+   "customer research",
+   "user testing"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 12,
+  "link": "https://www.nngroup.com/articles/",
+  "soft": false,
+  "esco": ""
+ },
+ "market_research": {
+  "en": "Market Research",
+  "ar": "أبحاث السوق",
+  "aliases": [
+   "market analysis",
+   "competitor analysis",
+   "competitive analysis",
+   "competitors analysis"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 10,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/b011c8b4-76e1-4bbc-8bb9-1d205e7b618a"
+ },
+ "ux": {
+  "en": "UX Design",
+  "ar": "تصميم تجربة المستخدم",
+  "aliases": [
+   "user experience",
+   "ux",
+   "ux/ui",
+   "ui/ux",
+   "user flows",
+   "user flow",
+   "information architecture",
+   "interaction design"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 30,
+  "link": "https://www.interaction-design.org/literature",
+  "soft": false,
+  "esco": ""
+ },
+ "ui_design": {
+  "en": "UI Design",
+  "ar": "تصميم الواجهات",
+  "aliases": [
+   "user interface design",
+   "ui",
+   "visual design",
+   "web design",
+   "design systems",
+   "design system",
+   "typography",
+   "app design"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 25,
+  "link": "https://m3.material.io/",
+  "soft": false,
+  "esco": ""
+ },
+ "figma": {
+  "en": "Figma",
+  "ar": "فيجما",
+  "aliases": [
+   "sketch app",
+   "adobe xd",
+   "invision",
+   "zeplin"
+  ],
+  "parents": [
+   "prototyping",
+   "ui_design"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 10,
+  "link": "https://help.figma.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "photoshop": {
+  "en": "Adobe Photoshop and Illustrator",
+  "ar": "فوتوشوب وإليستريتور",
+  "aliases": [
+   "photoshop",
+   "illustrator",
+   "adobe illustrator",
+   "indesign",
+   "adobe creative suite",
+   "adobe creative cloud",
+   "coreldraw"
+  ],
+  "parents": [
+   "graphic_design"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 25,
+  "link": "https://helpx.adobe.com/photoshop/tutorials.html",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326"
+ },
+ "graphic_design": {
+  "en": "Graphic Design",
+  "ar": "التصميم الجرافيكي",
+  "aliases": [
+   "graphic designer",
+   "brand identity",
+   "branding",
+   "logo design",
+   "banners",
+   "illustrations",
+   "illustration"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 25,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/7fb699d9-182a-430e-b7a0-6d8ed05c284b"
+ },
+ "motion": {
+  "en": "Motion Design",
+  "ar": "الموشن جرافيك",
+  "aliases": [
+   "after effects",
+   "adobe after effects",
+   "motion graphics",
+   "premiere pro",
+   "video editing",
+   "animation",
+   "cinema 4d"
+  ],
+  "parents": [
+   "graphic_design"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 30,
+  "link": "https://helpx.adobe.com/after-effects/tutorials.html",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/8afe68ff-b261-4fa8-ab25-bb30b0e5c292"
+ },
+ "digital_marketing": {
+  "en": "Digital Marketing",
+  "ar": "التسويق الرقمي",
+  "aliases": [
+   "online marketing",
+   "marketing strategy",
+   "marketing campaigns",
+   "marketing campaign",
+   "performance marketing",
+   "internet marketing",
+   "marketing strategies"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 25,
+  "link": "https://skillshop.withgoogle.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "paid_ads": {
+  "en": "Paid Advertising",
+  "ar": "الإعلانات المدفوعة",
+  "aliases": [
+   "google ads",
+   "facebook ads",
+   "meta ads",
+   "ppc",
+   "google adwords",
+   "media buying",
+   "tiktok ads",
+   "paid campaigns",
+   "paid media",
+   "ad campaigns",
+   "targeted advertising"
+  ],
+  "parents": [
+   "digital_marketing"
+  ],
+  "group": "",
+  "first": [
+   "digital_marketing"
+  ],
+  "hours": 15,
+  "link": "https://skillshop.withgoogle.com/",
+  "soft": false,
+  "esco": ""
+ },
+ "smm": {
+  "en": "Social Media Marketing",
+  "ar": "التسويق على السوشيال ميديا",
+  "aliases": [
+   "smm",
+   "social media",
+   "social networks",
+   "social media management"
+  ],
+  "parents": [
+   "digital_marketing"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 12,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/5303169c-75d6-4751-9136-a4b88343388c"
+ },
+ "seo": {
+  "en": "SEO",
+  "ar": "تحسين محركات البحث",
+  "aliases": [
+   "search engine optimization",
+   "link building",
+   "keyword research",
+   "ahrefs",
+   "semrush",
+   "serpstat",
+   "google search console",
+   "on-page"
+  ],
+  "parents": [
+   "digital_marketing"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 20,
+  "link": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+  "soft": false,
+  "esco": ""
+ },
+ "email_marketing": {
+  "en": "Email Marketing",
+  "ar": "التسويق بالإيميل",
+  "aliases": [
+   "mailchimp",
+   "email campaigns",
+   "klaviyo",
+   "sendgrid",
+   "hubspot"
+  ],
+  "parents": [
+   "digital_marketing"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "content_marketing": {
+  "en": "Content Creation",
+  "ar": "صناعة المحتوى",
+  "aliases": [
+   "content marketing",
+   "content strategy",
+   "content plan",
+   "content creation",
+   "content management",
+   "content writing"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 15,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "writing": {
+  "en": "Writing and Editing",
+  "ar": "الكتابة والتحرير",
+  "aliases": [
+   "copywriting",
+   "writing skills",
+   "technical writing",
+   "blog posts",
+   "articles",
+   "proofreading",
+   "editing",
+   "storytelling"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 20,
+  "link": "https://developers.google.com/tech-writing",
+  "soft": false,
+  "esco": ""
+ },
+ "hr_ops": {
+  "en": "HR Operations",
+  "ar": "عمليات الموارد البشرية",
+  "aliases": [
+   "hr administration",
+   "hr processes",
+   "personnel administration",
+   "hr management",
+   "labor law",
+   "labour law",
+   "payroll",
+   "hr policies",
+   "employee relations",
+   "hr administrator"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 20,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "recruiting": {
+  "en": "Recruiting",
+  "ar": "التوظيف",
+  "aliases": [
+   "recruitment",
+   "talent acquisition",
+   "sourcing",
+   "interviewing candidates",
+   "candidate search",
+   "linkedin recruiter",
+   "screening",
+   "boolean search",
+   "headhunting"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 15,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "people_dev": {
+  "en": "Employee Development",
+  "ar": "تطوير الموظفين",
+  "aliases": [
+   "onboarding",
+   "performance review",
+   "performance reviews",
+   "performance management",
+   "employee engagement",
+   "employer branding",
+   "team building",
+   "corporate culture",
+   "adaptation of"
+  ],
+  "parents": [
+   "hr_ops"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 12,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "sales": {
+  "en": "Sales",
+  "ar": "المبيعات",
+  "aliases": [
+   "b2b sales",
+   "sales process",
+   "sales strategy",
+   "closing deals",
+   "upsell",
+   "upselling",
+   "cross-selling",
+   "presales",
+   "pre-sales",
+   "sales manager",
+   "sales funnel"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 20,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "lead_gen": {
+  "en": "Lead Generation",
+  "ar": "جذب العملاء المحتملين",
+  "aliases": [
+   "leads generation",
+   "lead gen",
+   "cold calls",
+   "cold calling",
+   "cold emails",
+   "linkedin sales navigator",
+   "sales navigator",
+   "upwork",
+   "prospecting",
+   "potential clients",
+   "new leads"
+  ],
+  "parents": [
+   "sales"
+  ],
+  "group": "",
+  "first": [],
+  "hours": 10,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "negotiation": {
+  "en": "Negotiation",
+  "ar": "التفاوض",
+  "aliases": [
+   "negotiations",
+   "negotiating"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "crm": {
+  "en": "CRM",
+  "ar": "إدارة علاقات العملاء",
+  "aliases": [
+   "crm system",
+   "crm systems",
+   "salesforce",
+   "pipedrive",
+   "zoho",
+   "customer relationship management"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 8,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/dc9a236c-c640-43c3-812f-269403591edb"
+ },
+ "client_mgmt": {
+  "en": "Client Management",
+  "ar": "إدارة العملاء",
+  "aliases": [
+   "account management",
+   "customer success",
+   "client relations",
+   "client relationships",
+   "customer relationships",
+   "customer service",
+   "client communication"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 10,
+  "link": "",
+  "soft": false,
+  "esco": ""
+ },
+ "finance": {
+  "en": "Financial Analysis",
+  "ar": "التحليل المالي",
+  "aliases": [
+   "financial analytics",
+   "financial modeling",
+   "financial models",
+   "financial reporting",
+   "financial reports",
+   "financial planning",
+   "budget control",
+   "forecasting and budgeting",
+   "p&l",
+   "cash flow"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [
+   "excel"
+  ],
+  "hours": 25,
+  "link": "https://www.khanacademy.org/economics-finance-domain/core-finance",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/99571e68-801f-49af-a897-5f75996642e1"
+ },
+ "accounting": {
+  "en": "Accounting",
+  "ar": "المحاسبة",
+  "aliases": [
+   "ifrs",
+   "gaap",
+   "us gaap",
+   "bookkeeping",
+   "management accounting",
+   "quickbooks",
+   "taxation"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 30,
+  "link": "",
+  "soft": false,
+  "esco": "http://data.europa.eu/esco/skill/ecc18804-a466-40d9-98b4-fba5cd67dd4b"
+ },
+ "agile": {
+  "en": "Agile",
+  "ar": "منهجية أجايل",
+  "aliases": [
+   "scrum",
+   "kanban",
+   "jira"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 6,
+  "link": "https://scrumguides.org/",
+  "soft": false,
+  "esco": ""
+ },
+ "communication": {
+  "en": "Communication",
+  "ar": "التواصل",
+  "aliases": [
+   "communication skills",
+   "presentation skills"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 0,
+  "link": "",
+  "soft": true,
+  "esco": "http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7"
+ },
+ "teamwork": {
+  "en": "Teamwork",
+  "ar": "العمل الجماعي",
+  "aliases": [
+   "team player",
+   "team work",
+   "collaboration"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 0,
+  "link": "",
+  "soft": true,
+  "esco": ""
+ },
+ "problem_solving": {
+  "en": "Problem Solving",
+  "ar": "حل المشكلات",
+  "aliases": [
+   "problem-solving",
+   "analytical thinking",
+   "analytical skills"
+  ],
+  "parents": [],
+  "group": "",
+  "first": [],
+  "hours": 0,
+  "link": "",
+  "soft": true,
+  "esco": ""
+ }
+}
