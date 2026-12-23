@@ -74,7 +74,7 @@ I ranked 50 jobs for each of 600 anonymous CVs. Ten of the 50 came from the same
 | `ml/` | Scripts that build the skill dictionary and job data, and run the evaluation |
 | `data/` | The skill dictionary (203 skills), job demand and evaluation results |
 | `tests/` | Tests for the scoring and the API |
-| `docs/` | [Decisions](decisions.md), [evaluation plan](evaluation-plan.md) and [full study](study.md), in Arabic |
+| `docs/` | This page and the screenshots |
 
 ## Data sources
 
