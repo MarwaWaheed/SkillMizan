@@ -1,81 +1,127 @@
 # SkillMizan | ميزان المهارات
 
-نظام بيساعد طلاب الجامعة والخريجين يعرفوا مهاراتهم مناسبة لأنهي وظايف، وناقصهم إيه، ويبدأوا منين.
+Upload your CV and find out how ready you are for a job, which skills you are missing, and what to learn first. The site works in Arabic and English.
 
-**جرّب الموقع:** https://skill-mizan.vercel.app
+**[Try it live](https://skill-mizan.vercel.app)** · [ملخص بالعربي](#ملخص-بالعربي)
 
-## التشغيل
+![The home page: Mizo, the CV character, asks for your CV](docs/images/home.jpg)
+
+## What it does
+
+- **Reads your CV** (PDF or DOCX, Arabic or English) and lists your skills with the line that proves each one.
+- **Scores your readiness** for 42 jobs, from Data Analyst to HR, using the skills real job posts ask for.
+- **Compares you with a job post.** Paste its text or a link. LinkedIn posts have to be pasted as text.
+- **Explains every point.** The parts add up to the score, so you can see where it came from.
+- **Builds a learning plan** in the right order, based on your hours per week.
+
+| Your result | A job post |
+|---|---|
+| ![Readiness score with skills you have and skills to work on](docs/images/result.jpg) | ![Match score for one job post](docs/images/job.jpg) |
+
+## How the job match is scored
+
+| Part | Points |
+|---|---|
+| Skills | 55 |
+| Similarity in meaning | 20 |
+| Years of experience | 15 |
+| Education | 10 |
+
+If a post doesn't mention a part, its points are shared among the others. Skills can earn partial credit:
+
+| Your CV | The job asks for | Credit |
+|---|---|---|
+| Power BI | Power BI | 100% |
+| A tool, such as PyTorch | Its field, Deep Learning | 70% |
+| A close alternative | A similar tool | 50% |
+| The field | One of its tools | 30% |
+
+Similarity in meaning comes from [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small), running on the CPU. It is left out for mostly Arabic text, because its scale was only measured on English.
+
+## Does it work?
+
+I ranked 50 jobs for each of 600 anonymous CVs. Ten of the 50 came from the same field as the CV, and a good system puts those first. Higher nDCG@10 is better, and random order scores about 0.20.
+
+| System | nDCG@10 | 95% interval |
+|---|---|---|
+| Full-text embedding | 0.382 | 0.368–0.395 |
+| Exact skill names | 0.409 | 0.393–0.425 |
+| TF-IDF | 0.427 | 0.413–0.442 |
+| Skill dictionary | 0.461 | 0.445–0.478 |
+| Dictionary + partial credit | 0.478 | 0.461–0.495 |
+| **Dictionary + partial credit + meaning (used here)** | **0.496** | 0.480–0.512 |
+
+**Limits**
+
+- The result is promising but needs confirming on new data. This was the fourth run on the same test, and the dictionary was extended from job posts that may overlap with it.
+- The test asks "same field?", not "right for this person?". No specialists have rated the matches yet.
+- Nine of the 42 jobs were tested. For software testing (QA), plain TF-IDF did better.
+- Accuracy in Arabic has not been measured.
+- The score is not your chance of being hired.
+
+## Privacy
+
+The CV is read once and not stored. Your skills and scores stay in your own browser, and you can delete them at any time.
+
+## Run it on your computer
+
+You need Python 3.11 or newer. These commands are for Windows PowerShell.
 
 ```powershell
+git clone https://github.com/MarwaWaheed/SkillMizan.git
+cd SkillMizan
 python -m venv $HOME\.venvs\skillmizan
-```
-
-```powershell
 & $HOME\.venvs\skillmizan\Scripts\python.exe -m pip install -r requirements.txt
-```
-
-```powershell
+& $HOME\.venvs\skillmizan\Scripts\python.exe ml/get_model.py
 & $HOME\.venvs\skillmizan\Scripts\python.exe -m app.main
 ```
 
-وافتح http://localhost:8100
+Then open http://localhost:8100. Next time, just run `start.bat`.
 
-بعد أول تثبيت على Windows، ممكن تشغّله بملف `start.bat` على طول.
+`get_model.py` downloads the meaning model (about 135 MB). Without it the site still works, but scores leave out similarity in meaning.
 
-نموذج المعنى (حوالي 135MB) مش في Git. الأمر ده بينزّله من [Xenova/multilingual-e5-small](https://huggingface.co/Xenova/multilingual-e5-small) في `models/`. من غيره الموقع بيشتغل، بس من غير جزء "تشابه المعنى".
-
-```powershell
-& $HOME\.venvs\skillmizan\Scripts\python.exe ml/get_model.py
-```
-
-## الملفات
-
-| الملف | وظيفته |
-|---|---|
-| `app/parsing.py` | قراءة PDF وDOCX والأقسام وسنين الخبرة وفحص الجودة |
-| `app/skills.py` | إيجاد المهارات، وحساب الدرجة الجزئية بينها |
-| `app/matching.py` | درجة التوافق وأسبابها والمهارات الناقصة |
-| `app/more_jobs.py` | الوظايف الإضافية في خانة البحث |
-| `app/career.py` | درجة الاستعداد وخطة التعلم |
-| `app/embed.py` | تشابه المعنى بنموذج multilingual-e5-small |
-| `app/person.py` | فحص بيانات الزائر اللي بتيجي من متصفحه |
-| `app/main.py` | الـ API والموقع |
-| `ml/build_taxonomy.py` | قاموس المهارات وربطه بـ ESCO |
-| `ml/fetch_data.py` | تنزيل بيانات Djinni (حوالي 380MB) |
-| `ml/build_site_data.py` | طلب السوق والوظايف المستخدمة في الموقع |
-| `ml/evaluate.py` | مقارنة 6 أنظمة وحساب هامش الثقة |
-| `web/` | الموقع، عربي وإنجليزي، 3 صفحات: الرئيسية، ونتيجتي، والوظايف |
-
-## الاختبارات
+To run the tests:
 
 ```powershell
 & $HOME\.venvs\skillmizan\Scripts\python.exe -m pip install -r requirements-dev.txt
-```
-
-```powershell
 & $HOME\.venvs\skillmizan\Scripts\python.exe -m unittest discover tests
 ```
 
-## فرق النسخة دي عن الدراسة
+## Project structure
 
-| في الدراسة | هنا | السبب |
-|---|---|---|
-| React + Vite | HTML وJavaScript | Node مش موجود على الجهاز |
-| PostgreSQL + pgvector | متصفح الزائر وNumPy | السيرفر مش بيحفظ بيانات حد، وبيانات الوظايف صغيرة |
-| Login | من غير حساب | المهارات والدرجات في متصفح الزائر، ويقدر يمسحها |
-| Azure وMLflow | Vercel | استضافة مجانية تكفي الموقع |
+| Path | What is in it |
+|---|---|
+| `app/` | The FastAPI server: CV reading, skill finding, scoring and the learning plan |
+| `web/` | The site, in plain HTML, CSS and JavaScript |
+| `ml/` | Scripts that build the skill dictionary and job data, and run the evaluation |
+| `data/` | The skill dictionary (203 skills), job demand and evaluation results |
+| `tests/` | Tests for the scoring and the API |
+| `docs/` | [Decisions](docs/decisions.md), [evaluation plan](docs/evaluation-plan.md) and [full study](docs/study.md), in Arabic |
 
-## المستندات
+**Built with** Python, FastAPI, NumPy, ONNX Runtime, pypdf, python-docx and JavaScript. Hosted on Vercel.
 
-- [القرارات](docs/decisions.md)
-- [خطة التقييم](docs/evaluation-plan.md)
-- [الدراسة الكاملة](docs/study.md)
+## Data sources
 
-## مصادر البيانات
+- Job posts and anonymous CVs: Djinni recruitment dataset, [jobs](https://huggingface.co/datasets/lang-uk/recruitment-dataset-job-descriptions-english) and [CVs](https://huggingface.co/datasets/lang-uk/recruitment-dataset-candidate-profiles-english). The raw data is not in this repository.
+- Skills: 49 of the 203 are linked to the European [ESCO](https://esco.ec.europa.eu/) classification.
 
-- الوظايف والسير الذاتية المجهولة: [وظايف Djinni](https://huggingface.co/datasets/lang-uk/recruitment-dataset-job-descriptions-english) و[CVs Djinni](https://huggingface.co/datasets/lang-uk/recruitment-dataset-candidate-profiles-english). البيانات الخام مش في Git.
-- المهارات: 49 مهارة مربوطة بتصنيف [ESCO](https://esco.ec.europa.eu/).
+<div dir="rtl">
 
-## حدود النتايج
+## ملخص بالعربي
 
-الدرجة بتقيس التوافق مع نص الإعلان، ومش احتمال قبول. نتايج التقييم مبشّرة ومحتاجة تأكيد على بيانات جديدة، ولسه مفيش تقييم من ناس متخصصة ولا اختبار للعربي.
+**SkillMizan** مشروع جامعي بيساعد الطلاب والخريجين يعرفوا هم جاهزين لأنهي شغل، وناقصهم إيه، ويبدأوا منين.
+
+- ارفع الـ CV واختار وظيفة من 42 وظيفة، وهتشوف درجة استعدادك.
+- الصق إعلان أو لينك وظيفة، وهتعرف مناسب ليك قد إيه، وكل نقطة جت منين.
+- خد خطة تعلم مترتبة على حسب ساعاتك في الأسبوع.
+- الـ CV مش بيتحفظ، ومهاراتك ودرجاتك بتفضل في متصفحك إنت.
+
+الدرجة بتقيس التوافق، ومش احتمال قبول. النتايج مبشّرة ومحتاجة تأكيد على بيانات جديدة.
+
+**[جرّب الموقع](https://skill-mizan.vercel.app)**
+
+</div>
+
+## Author
+
+**Marwa Waheed** · [GitHub](https://github.com/MarwaWaheed)
