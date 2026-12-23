@@ -2,6 +2,10 @@
 
 ### 🔗 [skill-mizan.vercel.app](https://skill-mizan.vercel.app)
 
+[![Mizo shows how SkillMizan works](docs/video/preview.gif)](docs/video/skillmizan.mp4)
+
+▶️ **[Watch the full video with sound](docs/video/skillmizan.mp4)** (44 seconds)
+
 ![Home page: Mizo, the CV character, asks for your CV](docs/images/home.jpg)
 
 ![Your result: readiness score, skills you have and skills to work on](docs/images/result.jpg)
